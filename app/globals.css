@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html,body{height:100%;background:#0B0F19;color:#e2e8f0}
+.glass{@apply backdrop-blur-md bg-slate-900/70 border border-slate-800/80 rounded-xl shadow-[0_0_30px_-12px_#06b6d4]}
+.leaflet-container{background:#0B0F19}
+.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.82) saturate(.65)}
+.leaflet-tooltip{background:#111827;color:#e2e8f0;border:1px solid #1e293b;border-radius:10px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
