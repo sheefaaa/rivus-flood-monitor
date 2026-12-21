@@ -1,5 +1,9 @@
 # Rivus
 
+## Live demo
+
+Visit the public demo at [rivus-flood-monitor.vercel.app](https://rivus-flood-monitor.vercel.app/). It is a prototype, not an official flood-warning service; see the data limitations below.
+
 ## Run locally
 
 ```powershell
